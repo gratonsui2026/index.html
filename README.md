@@ -1,3 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GRAT on Sui - Growth, Reward And Trust</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0a0f2e;color:white;text-align:center}
+header{padding:50px 20px;background:linear-gradient(135deg,#4da3ff,#7b2ff7)}
+header img{width:120px;height:120px;border-radius:50%;border:4px solid white}
+h1{font-size:42px;margin:15px 0 5px}
+.tag{font-size:20px;opacity:.9}
+.btn{display:inline-block;margin:20px 10px;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold}
+.blue{background:white;color:#4a2ff7}
+.outline{border:2px solid white;color:white}
+section{padding:40px 20px;max-width:800px;margin:auto;text-align:left}
+h2{font-size:28px;margin-bottom:15px;color:#4da3ff;text-align:center}
+.card{background:#131a4a;padding:25px;border-radius:15px;margin:15px 0}
+.card b{color:#ffd700}
+footer{padding:20px;opacity:.6;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<img src="https://files.catbox.moe/kjpxot.jpg" alt="GRAT Logo">
+<h1>GRAT on Sui</h1>
+<p class="tag"><b>GRAT = Growth, Reward And Trust</b></p>
+<p>Community token on Sui Blockchain.</p>
+<a class="btn blue" href="#">Buy GRAT</a>
+<a class="btn outline" href="#">Join Community</a>
+</header>
+<section>
+<h2>Tokenomics</h2>
+<div class="card">
+<p><b>Total Supply:</b> 200,000,000 GRAT</p><br>
+<p><b>Network:</b> Sui Blockchain</p><br>
+<p><b>Community:</b> 100% Community Driven</p>
+</div>
+<h2>About GRAT</h2>
+<div class="card">
+<p>GRAT is built for Growth, Reward and Trust. A community token for everyone on Sui.</p>
+</div>
+</section>
+<footer>© 2026 GRAT on Sui - All Rights Reserved</footer>
+</body>
+</html>
 ![GRAT ON SUI](https://files.catbox.moe/kjpxot.jpg)
 # GRAT on Sui
 **GRAT = Growth, Reward And Trust**
