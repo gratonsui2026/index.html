@@ -1,93 +1,156 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GRAT on Sui - Growth, Reward And Trust</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#0a0f2e;color:#fff;line-height:1.6}
-header{padding:50px 20px;text-align:center;background:linear-gradient(135deg,#4da3ff,#7b2ff7)}
-header img{width:130px;height:130px;border-radius:50%;border:4px solid #fff;object-fit:cover}
-h1{font-size:40px;margin:15px 0 5px}
-.btn{display:inline-block;margin:15px 8px;padding:13px 26px;border-radius:30px;text-decoration:none;font-weight:bold}
-.w{background:#fff;color:#4a2ff7}.o{border:2px solid #fff;color:#fff}
-section{padding:35px 20px;max-width:850px;margin:auto}
-h2{color:#4da3ff;text-align:center;margin-bottom:18px;font-size:26px}
-.card{background:#131a4a;padding:22px;border-radius:14px;margin:14px 0}
-.card b{color:#ffd700}
-.contract{word-break:break-all;background:#000;padding:12px;border-radius:8px;font-size:13px}
-footer{padding:25px;text-align:center;opacity:.6;font-size:13px}
-</style>
-</head>
-<body>
-<header>
-<img src="https://files.catbox.moe/kjpxot.jpg" alt="GRAT Logo">
-<h1>GRAT on Sui</h1>
-<p><b>GRAT = Growth, Reward And Trust</b></p>
-<p>Community token on Sui Blockchain. Built by the community, for the community.</p>
-<a class="btn w" href="https://app.cetus.zone/swap" target="_blank">Buy GRAT</a>
-<a class="btn o" href="https://t.me/gratonsui" target="_blank">Join Telegram</a>
-</header>
+*GRAT ON SUI - $GRT*
+*WHITEPAPER*
+*Version 1.7 | Sui Network | 2026*
 
-<section><h2>Why GRAT?</h2><div class="card">
-<p>GRAT means <b>Growth, Reward And Trust</b>. Created for fun, community and fair distribution. No hidden allocation, no hidden mint, no hidden functions. Our mission is simple: Grow together with the community.</p>
-<p style="margin-top:10px"><b>Vision:</b> To build one of the strongest meme communities on Sui, built on Growth, Reward and Trust.</p>
-<p style="margin-top:10px"><b>Mission:</b> To grow, reward and build trust. Everyone who holds, supports and shares GRAT will be rewarded.</p>
-</div></section>
+*Official Website:* https://gratonsui.com
+*Network:* Sui Network
+*Contract Address:* 0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21::grt::GRT
 
-<section><h2>Tokenomics</h2><div class="card">
-<p><b>Total Supply:</b> 200,000,000 GRAT</p>
-<p><b>Network:</b> Sui Network</p>
-<p><b>Standard:</b> Sui Coin Standard</p>
-<p><b>Decimals:</b> 9</p>
-<p><b>Official Website:</b> gratonsui.com</p>
-</div></section>
+*TABLE OF CONTENTS*
+1. Letter From The Team - Why People Are Not Trading Yet?
+2. Abstract
+3. Vision & Mission
+4. Token Information
+5. Tokenomics & Distribution
+6. Liquidity Lock & Supply Security
+7. Roadmap
+8. How To Buy
+9. Official Links & Verification Status
+10. Exchange - From DEX To CEX
+11. Listing Information
+12. Disclaimer
 
-<section><h2>Token Distribution</h2><div class="card">
-<p>🔥 <b>Liquidity Pool:</b> 67,000,000 GRAT (33.5%) - For trading on Cetus</p>
-<p>👥 <b>Community:</b> 80,000,000 GRAT (40%) - Airdrops, rewards, events</p>
-<p>📈 <b>Marketing & Growth:</b> 33,000,000 GRAT (16.5%) - Listings, partnerships</p>
-<p>💎 <b>Team:</b> 20,000,000 GRAT (10%) - No team wallet holds hidden supply</p>
-<p style="margin-top:10px">✅ <b>All allocation is public. No further minting.</b> Supply is locked, no inflation. No mint authority. Liquidity is proven in our Verified Source Code on SuiVision.</p>
-</div></section>
+---
 
-<section><h2>Official Contract Address</h2><div class="card">
-<p>Always verify you are using the official Contract Address. Beware of fake tokens.</p>
-<div class="contract">0x1e6c2d70cb8c6d4e6d4895290d16a6d43342e6d0bc6d6c6d0bc6d6c6d0bc6 - SAKE DUBA CONTRACT DINKA A GITHUB KA MAYAR DA SHI NAN</div>
-<p style="margin-top:10px"><a style="color:#4da3ff" href="https://suivision.xyz" target="_blank">View on SuiVision</a></p>
-</div></section>
+*1. LETTER FROM THE TEAM - WHY PEOPLE ARE NOT TRADING YET? WE UNDERSTAND.*
 
-<section><h2>Roadmap</h2>
-<div class="card"><b>Phase 1 - Launch</b><br>Token Creation, Website, Telegram & Community</div>
-<div class="card"><b>Phase 2 - Market Listing</b><br>DEX Listing - 30 November 2026, Verification, SuiVision Verified</div>
-<div class="card"><b>Phase 3 - Official Growth</b><br>More holders, partnerships, listings, CoinGecko / CoinMarketCap listing</div>
-<div class="card"><b>Phase 4 - CEX Listing</b><br>Centralized Exchange Listing - Our Destination</div>
-</section>
+Many people see GRAT and hesitate. Not because GRAT is not good, but because of one reason: GRAT is not Verified yet.
 
-<section><h2>How To Buy</h2><div class="card">
-<p><b>1.</b> Download Sui Wallet - Buy SUI on Cetus or an Exchange</p>
-<p><b>2.</b> Go to Cetus - https://app.cetus.zone/swap</p>
-<p><b>3.</b> Paste Contract Address - Swap SUI for GRAT</p>
-</div></section>
+In crypto, people are afraid of scam tokens. When a wallet shows "Proceed with caution", people run away. We understand that fear. It is normal.
 
-<section><h2>Official Links</h2><div class="card">
-<p>Website: gratonsui.com</p>
-<p>Telegram: t.me/gratonsui</p>
-<p>X / Twitter: @gratonsui</p>
-<p>GitHub: github.com/gratonsui</p>
-</div></section>
+But here is the truth: GRAT is not here for a quick pump and dump. We are not here to run away.
 
-<section><h2>Listing Information</h2><div class="card">
-<p><b>Official Listing Date:</b> 30 November 2026, 6:00 PM WAT (Nigeria)</p>
-<p><b>First Exchange:</b> DEX to CEX - GRAT on Cetus (DEX). That is our first market.</p>
-<p>CEX Listing - MEXC, Gate.io, Bitget, CoinW, BitMart. So people everywhere can buy GRAT with Naira, Dollar, USDT.</p>
-</div></section>
+We are here for the Community.
 
-<section><h2>Disclaimer</h2><div class="card">
-<p>Crypto is volatile. $GRAT is a meme token for community and fun. Not financial advice. Do your own research. Never invest what you can lose.</p>
-</div></section>
+Our mission is simple: Get GRAT Verified, build trust, and build a strong token for the world.
 
-<footer>© 2026 GRAT on Sui - Growth, Reward And Trust<br>https://gratonsui.com</footer>
-</body>
-</html>
+*Our Promise:* Once GRAT is Verified on Sui Wallet, Cetus, CoinGecko and CoinMarketCap, people will see the real GRAT.
+
+We have a plan. We have a community. We have a vision.
+
+We believe GRAT 🚀 WILL become one of the strongest tokens in the world, because we are building it with honesty, patience, and community.
+
+We did not come to pass by. We came to stay. We came for the Community.
+
+*Verified is not our dream. Verified is our starting point.*
+
+---
+
+*2. ABSTRACT*
+GRAT on Sui ($GRT) is a community-driven memecoin on the Sui Network. Created for fun, community, and fair distribution. No hidden allocation. Transparent and simple.
+
+GRAT was built to give everyone a fair chance to participate in the growth of a community token on one of the fastest blockchains in the world.
+
+---
+
+*3. VISION & MISSION*
+*Vision:* To build one of the strongest meme communities on Sui.
+*Mission:* Fair chance for everyone to own $GRT, trade easily on Cetus, and grow together with transparency and trust.
+
+---
+
+*4. TOKEN INFORMATION*
+- *Token Name:* GRAT on Sui
+- *Ticker:* $GRT
+- *Network:* Sui Network
+- *Standard:* Sui Coin Standard
+- *Total Supply:* 200,000 $GRT
+- *Decimals:* 9
+- *Official Website:* https://gratonsui.com
+- *Contract Address:* 0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21::grt::GRT
+
+---
+
+*5. TOKENOMICS & DISTRIBUTION*
+Total Supply: 200,000 $GRT
+- *Community - 75,000 $GRT (37.5%)* - For community distribution, airdrops, rewards and growth.
+- *Liquidity Pool - 67,000 $GRT (33.5%)* - For trading on Cetus. LOCKED.
+- *Marketers - 50,000 $GRT (25%)* - For marketing, partnerships and awareness.
+- *Investors - 7,000 $GRT (3.5%)* - 1,750 $GRT x 4 Investors.
+- *Funder - 1,000 $GRT (0.5%)* - For initial funding.
+*Verification:* 75,000 + 67,000 + 50,000 + 7,000 + 1,000 = 200,000 $GRT (100%) ✅
+No team wallet holds hidden supply. All allocation is public.
+
+---
+
+*6. LIQUIDITY LOCK & SUPPLY SECURITY*
+*Liquidity Lock 🔒* The Liquidity Pool of 67,000 $GRT is LOCKED. No one can remove the Liquidity, not even the Team. Community funds are safe. Status: LOCKED ✅
+*Mint & Supply* Total Supply is fixed at 200,000 $GRT. No further minting will occur. Supply is locked, no inflation. No mint authority.
+
+---
+
+*7. ROADMAP*
+*Phase 1 - Launch:* Token Creation, Website, Telegram & X Community
+*Phase 2 - Community:* Community Distribution of 75,000 $GRT
+*Phase 3 - Trading:* Liquidity Pool 67,000 $GRT on Cetus - LOCKED 🔒
+*Phase 4 - Growth:* More holders, partnerships, listings, Verification
+*Phase 5 - Listing:* Official Market Listing - 30 November 2026
+*Phase 6 - Exchange:* CEX Listing - From DEX to Centralized Exchange 🚀
+
+*Verification Goal:* Sui Wallet Verified, Cetus Verified, CoinGecko Listing, CoinMarketCap Listing.
+
+---
+
+*8. HOW TO BUY*
+1. Download Sui Wallet
+2. Buy SUI
+3. Go to Cetus - https://app.cetus.zone
+4. Paste Contract Address
+5. Swap SUI for $GRT
+Always verify you are using the official Contract Address above. Beware of fake tokens.
+
+---
+
+*9. OFFICIAL LINKS & VERIFICATION STATUS*
+- *Website:* https://gratonsui.com
+- *Linktree:* https://linktr.ee/gratcoins
+- *Telegram:* https://t.me/GRATonSui_Official
+- *X (Twitter):* https://x.com/GRATonSui
+- *Buy on Cetus:* https://app.cetus.zone
+*Verification Status:* Pending - Application in progress for Sui Registry, Cetus, CoinGecko and CoinMarketCap.
+
+---
+
+*10. EXCHANGE - FROM DEX TO CEX 🚀🚗*
+
+GRAT starts on Cetus (DEX). That is our first market.
+
+But GRAT will not stop there. After Verification, GRAT will move to Centralized Exchange (CEX).
+
+*Our Exchange Journey:*
+*Step 1:* Cetus (DEX) - Already Live
+*Step 2:* Verification - CoinGecko & CoinMarketCap
+*Step 3:* CEX Listing - MEXC, http://Gate.io, Bitget, KuCoin
+
+*Why Exchange?*
+- So people everywhere can buy GRAT with Naira, Dollar, USDT, without Sui Wallet stress
+- So GRAT becomes known around the world
+- So GRAT price becomes stronger
+
+We did not come to stay only on Cetus. We came to go to Exchange. We came for the Community. We came to stay in the world.
+
+*GRAT on Exchange is our next destination.*
+
+---
+
+*11. LISTING INFORMATION*
+*Official Listing Date:* 30 November 2026
+*Listing Time:* 6:00 PM WAT (Nigeria) / 12:00 PM EST (New York, USA) / 9:00 AM PST (California, USA)
+*Platform:* Cetus - https://app.cetus.zone
+
+---
+
+*12. DISCLAIMER*
+Crypto is volatile. $GRT is a meme token for community and fun. Not financial advice. Do your own research. Only invest what you can afford to lose.
+
+*GRAT on Sui - $GRT | https://gratonsui.com*
