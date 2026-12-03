@@ -3,97 +3,104 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GRAT on Sui - Growth, Reward And Trust</title>
+<title>GRAT - Growth. Reward. Trust. | On SUI</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',Arial,sans-serif;background:#ffffff;color:#111;line-height:1.7}
-.topbar{position:sticky;top:0;z-index:999;background:#ffffff;border-bottom:3px solid #ffd700;padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:12px}
-.topbar img{width:48px;height:48px;object-fit:cover;border-radius:50%;border:2px solid #ffd700}
-.topbar b{font-size:22px;letter-spacing:2px;color:#111}
-.topbar b span{color:#b8860b}
-.topbar a{background:#ffd700;color:#000;padding:7px 18px;border-radius:20px;font-weight:800;font-size:13px;text-decoration:none}
-.hero{background:#ffffff;text-align:center;padding:40px 18px 40px;border-bottom:3px solid #ffd700}
-.hero-logo{width:170px;height:170px;object-fit:cover;border-radius:50%;border:4px solid #ffd700;box-shadow:0 0 30px rgba(255,215,0,.6);margin:0 auto 15px;display:block}
-.hero h1{font-size:50px;line-height:1.1;color:#111}
-.hero h1 span{color:#b8860b}
-.hero p{max-width:720px;margin:12px auto;font-weight:600;color:#333}
-.badge{display:inline-block;background:#ffd700;color:#000;padding:8px 20px;border-radius:30px;font-weight:800;font-size:12px;margin:4px}
-.badge2{display:inline-block;background:#fff;border:2px solid #b8860b;color:#b8860b;padding:7px 20px;border-radius:30px;font-weight:800;font-size:12px;margin:4px}
-.btn{display:inline-block;background:#ffd700;color:#000;padding:14px 30px;border-radius:30px;font-weight:800;text-decoration:none;margin:8px 5px}
-.btn2{display:inline-block;background:#111;color:#fff;padding:14px 28px;border-radius:30px;font-weight:800;text-decoration:none;margin:8px 5px}
-.container{max-width:920px;margin:0 auto;padding:25px 16px 10px;background:#ffffff}
-.hint{text-align:center;background:#fff8dc;border:2px solid #ffd700;border-radius:14px;padding:15px;margin-bottom:22px;color:#111;font-weight:800}
-details{border-radius:16px;margin-bottom:12px;overflow:hidden;border:1px solid #ddd}
-summary{list-style:none;cursor:pointer;padding:20px;font-size:20px;font-weight:800;display:flex;justify-content:space-between;align-items:center;color:#fff}
-summary::-webkit-details-marker{display:none}
-summary::after{content:'+ OPEN ▼';font-size:12px;background:rgba(0,0,0,.35);padding:7px 12px;border-radius:20px;white-space:nowrap}
-details[open] summary::after{content:'- CLOSE ▲'}
-.content{padding:22px;background:#ffffff;color:#222}
-.content p,.content li{font-size:16px;margin:8px 0}
-.content ul,.content ol{padding-left:20px}
-.box{background:#fff8dc;border:1px dashed #b8860b;border-radius:12px;padding:14px;word-break:break-all;font-size:13px;margin:12px 0;color:#111}
-.bottom-banner{max-width:920px;margin:10px auto 0;padding:0 16px 20px;text-align:center;background:#fff}
-.bottom-banner img{width:100%;border-radius:20px;border:3px solid #ffd700;display:block}
-.bottom-banner h2{font-size:28px;margin:18px 0 6px;color:#111}
-.bottom-banner h2 span{color:#b8860b}
-.bottom-banner p{color:#333;font-weight:600}
-.social-footer{background:#ffffff;border-top:2px solid #eee;padding:30px 16px 40px;text-align:center}
-.social-footer .lang{font-size:18px;font-weight:600;color:#111;margin-bottom:20px}
-.social-icons{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:22px}
-.social-icons a{width:58px;height:58px;border-radius:50%;background:#f5f5f5;border:1px solid #ddd;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:26px;box-shadow:0 3px 10px rgba(0,0,0,.08)}
-.social-icons a:active{transform:scale(.92)}
-.social-icons small{display:block;font-size:11px;font-weight:800;color:#111;margin-top:4px}
-.social-links{display:flex;justify-content:center;gap:28px}
-.social-links a{color:#111;text-decoration:none;font-size:18px}
-.footer{text-align:center;padding:15px;color:#888;font-size:13px;background:#fff}
-@media(max-width:600px){.hero h1{font-size:34px}.hero-logo{width:140px;height:140px}summary{font-size:17px}.topbar b{font-size:16px}.topbar a{display:none}.bottom-banner h2{font-size:22px}.social-icons a{width:52px;height:52px}}
-.s1 summary{background:#7c5a00}.s2 summary{background:#0a5c2e}.s3 summary{background:#0284c7}.s4 summary{background:#0f766e}.s5 summary{background:#1e3a8a}.s6 summary{background:#7c3aed}.s7 summary{background:#b91c1c}.s8 summary{background:#14532d}.s9 summary{background:#ea580c}.s10 summary{background:#0369a1}.s11 summary{background:#c026d3}.s12 summary{background:#a16207}.s13 summary{background:#374151}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#050810;color:#fff;line-height:1.6}
+a{color:#3b82f6;text-decoration:none}
+.container{max-width:1100px;margin:auto;padding:0 20px}
+header{padding:20px 0;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#050810;z-index:10}
+.logo{font-size:28px;font-weight:900;letter-spacing:2px}
+.logo span{color:#3b82f6}
+.btn{background:#2563eb;color:#fff;padding:12px 24px;border-radius:999px;font-weight:700;display:inline-block;border:none;cursor:pointer}
+.btn-outline{background:transparent;border:1px solid #333;padding:12px 24px;border-radius:999px;color:#fff;font-weight:700;display:inline-block}
+.hero{text-align:center;padding:80px 20px 40px}
+.hero h1{font-size:58px;line-height:1.05;font-weight:900}
+.hero h1 span{color:#3b82f6}
+.hero p{color:#9ca3af;max-width:600px;margin:20px auto;font-size:18px}
+.badge{display:inline-block;background:#111827;border:1px solid #1f2937;padding:6px 14px;border-radius:999px;font-size:13px;margin-bottom:20px}
+.contract{background:#0b1220;border:1px solid #1e293b;border-radius:16px;padding:16px;display:flex;justify-content:space-between;align-items:center;max-width:700px;margin:30px auto;gap:10px;flex-wrap:wrap}
+.contract code{font-size:13px;word-break:break-all;color:#cbd5e1}
+.copy{background:#2563eb;color:#fff;border:none;padding:10px 18px;border-radius:999px;cursor:pointer;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:50px 0}
+.card{background:#0b1220;border:1px solid #1e293b;border-radius:20px;padding:24px;text-align:center}
+.card h3{font-size:28px;margin:10px 0}
+.card p{color:#9ca3af;font-size:14px}
+.section{padding:60px 0}
+.section h2{font-size:36px;text-align:center;margin-bottom:10px}
+.section .sub{text-align:center;color:#9ca3af;margin-bottom:40px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.box{background:#0b1220;border:1px solid #1e293b;border-radius:20px;padding:28px}
+.box h3{margin-bottom:10px}
+.box p{color:#9ca3af;font-size:15px}
+.letter{background:#0b1220;border:1px solid #1e293b;border-radius:24px;padding:36px;max-width:800px;margin:auto}
+.letter p{color:#cbd5e1;margin-bottom:16px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:#0b1220;border:1px solid #1e293b;border-radius:20px;padding:24px}
+.step b{font-size:32px;color:#3b82f6}
+footer{text-align:center;padding:40px 0;color:#6b7280;border-top:1px solid #1e293b;margin-top:40px}
+@media(max-width:768px){.hero h1{font-size:38px}.stats,.grid3,.steps{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
-<div class="topbar"><img src="https://raw.githubusercontent.com/gratonsui2026/index.html/main/logo.jpg" alt="GRAT"><b>GRAT <span>ON SUI</span></b><a href="https://app.cetus.zone" target="_blank">Buy 🚀</a></div>
-<div class="hero">
-<img class="hero-logo" src="https://raw.githubusercontent.com/gratonsui2026/index.html/main/logo.jpg" alt="GRAT Logo">
-<h1>GRAT <span>ON SUI</span></h1>
-<p><b style="color:#b8860b">GRAT = Growth, Reward And Trust</b><br>Community token on Sui Blockchain. Built by the community, for the community.</p>
-<p>200K Fixed Supply | No Mint | Community Driven 🚀</p>
-<div style="margin-top:16px"><span class="badge">200K FIXED SUPPLY</span><span class="badge2">LIQUIDITY LOCKED 🔒</span></div>
-<div style="margin-top:12px"><a class="btn" href="https://app.cetus.zone" target="_blank">Buy on Cetus 🚀</a><a class="btn2" href="https://gratonsui.com" target="_blank">gratonsui.com</a></div>
-</div>
 <div class="container">
-<div class="hint">👆 TAP ANY SECTION BELOW TO OPEN AND READ IT</div>
-<details class="s1"><summary>1. WHAT IS GRAT?</summary><div class="content"><p><b>GRAT = Growth, Reward And Trust</b></p><p><b>G - Growth:</b> GRAT grows together with the Community. We are not here to disappear, we are here to grow.</p><p><b>R - Reward:</b> Everyone who holds, supports and shares GRAT will be rewarded. Community first.</p><p><b>A - And</b></p><p><b>T - Trust:</b> Truth and trust are our foundation. Liquidity Locked, Supply Fixed.</p><p><b>GRAT is not just a memecoin. GRAT is a promise.</b></p></div></details>
-<details class="s2"><summary>2. LETTER FROM THE TEAM</summary><div class="content"><p>Many people see GRAT and hesitate. Not because GRAT is not good, but because of one reason: They see "Proceed with caution" in wallet.</p><p>In crypto, people are afraid of scam tokens. We understand that fear. It is normal.</p><p>But here is the truth: GRAT is not here for a quick pump and dump. We are not here to run away. We are here for the Community.</p><p>Our source code is public for everyone to see on SuiVision. No hidden mint, no hidden functions.</p><p>Our mission is simple: Build <b>Growth</b>, give <b>Reward</b>, earn <b>Trust</b>.</p><p><i>Trust is our starting point.</i></p></div></details>
-<details class="s3"><summary>3. ABSTRACT</summary><div class="content"><p>GRAT on Sui ($GRT) is a community-driven token on the Sui Network. <b>GRAT means Growth, Reward And Trust.</b></p><p>Created for fun, community, and fair distribution. No hidden allocation. Transparent and simple.</p><p>GRAT was built to give everyone a fair chance to participate in the growth of a community token on one of the fastest blockchains in the world.</p><p><i>Built by the community, for the community.</i></p></div></details>
-<details class="s4"><summary>4. VISION & MISSION</summary><div class="content"><p><b>Vision:</b> To build one of the strongest meme communities on Sui, built on Growth, Reward And Trust.</p><p><b>Mission:</b> Fair chance for everyone to own $GRT, trade easily on Cetus, and grow together with transparency and trust.</p></div></details>
-<details class="s5"><summary>5. TOKEN INFORMATION</summary><div class="content"><p><b>Token Name:</b> GRAT on Sui<br><b>Ticker:</b> $GRT<br><b>Meaning:</b> Growth, Reward And Trust<br><b>Network:</b> Sui Network<br><b>Standard:</b> Sui Coin Standard<br><b>Total Supply:</b> 200,000 $GRT<br><b>Decimals:</b> 9<br><b>Website:</b> https://gratonsui.com</p><div class="box">Contract: 0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21::grt::GRT</div><a class="btn" href="https://suivision.xyz/package/0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21?tab=Code" target="_blank">View Contract on SuiVision</a></div></details>
-<details class="s6"><summary>6. TOKENOMICS & DISTRIBUTION</summary><div class="content"><p><b>Total Supply: 200,000 $GRT</b></p><ul><li><b>Community - 75,000 $GRT (37.5%)</b> - Airdrops, rewards and growth.</li><li><b>Liquidity Pool - 67,000 $GRT (33.5%)</b> - For trading on Cetus. LOCKED.</li><li><b>Marketers - 50,000 $GRT (25%)</b> - Marketing, partnerships and awareness.</li><li><b>Investors - 7,000 $GRT (3.5%)</b> - 1,750 x 4 Investors.</li><li><b>Funder - 1,000 $GRT (0.5%)</b> - For initial funding.</li></ul><p>✅ 75,000 + 67,000 + 50,000 + 7,000 + 1,000 = 200,000 $GRT (100%)</p><p>No team wallet holds hidden supply. All allocation is public.</p></div></details>
-<details class="s7"><summary>7. LIQUIDITY LOCK & SUPPLY SECURITY</summary><div class="content"><p>🔒 <b>Liquidity Lock:</b> The Liquidity Pool of 67,000 $GRT is LOCKED. No one can remove the Liquidity, not even the Team. Community funds are safe. Status: LOCKED ✅</p><p><b>Mint & Supply:</b> Total Supply is fixed at 200,000 $GRT. No further minting will occur. Supply is locked, no inflation. No mint authority. You can check the source code on SuiVision.</p></div></details>
-<details class="s8"><summary>8. ROADMAP</summary><div class="content"><p><b>Phase 1 - Launch:</b> Token Creation, Website, Telegram & X Community</p><p><b>Phase 2 - Community:</b> Distribution of 75,000 $GRT</p><p><b>Phase 3 - Trading:</b> Liquidity Pool 67,000 $GRT on Cetus - LOCKED 🔒</p><p><b>Phase 4 - Growth:</b> More holders, partnerships, Community Growth</p><p><b>Phase 5 - Listing:</b> Official Market Listing - 30 November 2026</p><p><b>Phase 6 - Exchange:</b> CEX Listing - From DEX to Centralized Exchange 🚀</p><p><b>Goal:</b> Sui Wallet, Cetus, CoinGecko, CoinMarketCap.</p></div></details>
-<details class="s9"><summary>9. HOW TO BUY</summary><div class="content"><ol><li>Download Sui Wallet</li><li>Buy SUI</li><li>Go to Cetus - app.cetus.zone</li><li>Paste Contract Address</li><li>Swap SUI for $GRT</li></ol><p>Always verify you are using the official Contract Address. Beware of fake tokens.</p></div></details>
-<details class="s10"><summary>10. OFFICIAL LINKS</summary><div class="content"><p><b>Website:</b> https://gratonsui.com<br><b>Linktree:</b> https://linktr.ee/gratcoins<br><b>Telegram:</b> https://t.me/GRATonSui_Official<br><b>X:</b> https://x.com/GRATonSui<br><b>Buy on Cetus:</b> https://app.cetus.zone<br><b>Contract:</b> SuiVision</p><p><b>Status:</b> Application in progress for Sui Registry, Cetus, CoinGecko and CoinMarketCap.</p></div></details>
-<details class="s11"><summary>11. EXCHANGE - FROM DEX TO CEX 🚀</summary><div class="content"><p>GRAT starts on Cetus (DEX). That is our first market.</p><p>But GRAT will not stop there. After growth, GRAT will move to Centralized Exchange (CEX).</p><p><b>Step 1:</b> Cetus (DEX) - Already Live<br><b>Step 2:</b> Growth - CoinGecko & CoinMarketCap in progress<br><b>Step 3:</b> CEX Listing - MEXC, Gate.io, Bitget, KuCoin</p><p>We did not come to stay only on Cetus. We came to go to Exchange. We came for the Community.</p><p><b>GRAT on Exchange is our next destination.</b></p></div></details>
-<details class="s12"><summary>12. LISTING INFORMATION</summary><div class="content"><p><b style="font-size:24px">✅ LIVE NOW - Listed 30 November 2026</b></p><p>6:00 PM WAT (Nigeria) / 12:00 PM EST (New York) / 9:00 AM PST (California)</p><p>Platform: Cetus - https://app.cetus.zone</p><a class="btn" href="https://t.me/GRATonSui_Official" target="_blank">Join Telegram</a><a class="btn" style="background:#111;color:#fff" href="https://x.com/GRATonSui" target="_blank">Follow on X</a></div></details>
-<details class="s13"><summary>13. DISCLAIMER</summary><div class="content"><p>Crypto is volatile. $GRT is a meme token for community and fun. Not financial advice. Do your own research. Only invest what you can afford to lose.</p></div></details>
-</div>
-<div class="bottom-banner">
-<img src="https://raw.githubusercontent.com/gratonsui2026/index.html/main/community.jpg" alt="GRAT Community is Rising">
-<h2>GRAT COMMUNITY IS <span>RISING!</span></h2>
-<p>One Community. One Journey.<br>The Journey Is Just Beginning! 🚀</p>
-<div style="margin-top:14px"><a class="btn" href="https://t.me/GRATonSui_Official" target="_blank">Join Telegram 🚀</a><a class="btn2" href="https://app.cetus.zone" target="_blank">Buy on Cetus</a></div>
+<header><div class="logo">GR<span>AT</span></div><div><a href="#" class="btn">Buy GRAT</a></div></header>
+
+<div class="hero">
+<div class="badge">● Built on SUI • Community Driven</div>
+<h1>GROWTH.<br>REWARD.<br><span>TRUST.</span></h1>
+<p>GRAT is a community-first token on SUI. Fixed supply. No mint. Liquidity locked. Built for long-term holders who believe in real growth.</p>
+<div style="margin-top:24px"><a href="#" class="btn">Buy on Cetus →</a> &nbsp; <a href="#" class="btn-outline">View Chart</a></div>
+<div class="contract"><code id="ca">0xYOUR_CONTRACT_ADDRESS_HERE_REPLACE_THIS</code><button class="copy" onclick="copyCA()">Copy</button></div>
+<p style="font-size:13px;color:#6b7280">Click Copy to copy contract address</p>
 </div>
 
-<div class="social-footer">
-<div class="lang">🌐 English (US)</div>
-<div class="social-icons">
-<a href="https://x.com/GRATonSui" target="_blank" title="X">𝕏<br><small>X</small></a>
-<a href="https://t.me/GRATonSui_Official" target="_blank" title="Telegram">✈️<br><small>Telegram</small></a>
-<a href="https://gratonsui.com" target="_blank" title="Website">🌐<br><small>Website</small></a>
-<a href="https://linktr.ee/gratcoins" target="_blank" title="Linktree">🔗<br><small>Links</small></a>
-<a href="https://app.cetus.zone" target="_blank" title="Cetus">💧<br><small>Cetus</small></a>
+<div class="stats">
+<div class="card"><p>💎</p><h3>200,000</h3><p>Fixed Supply<br>No Mint Ever</p></div>
+<div class="card"><p>🔒</p><h3>Locked</h3><p>Liquidity Locked<br>For Trust</p></div>
+<div class="card"><p>👥</p><h3>Community</h3><p>100% Community<br>Driven</p></div>
+<div class="card"><p>⚡</p><h3>SUI</h3><p>Fast & Low Fees<br>On SUI Network</p></div>
 </div>
-<div class="social-links"><a href="https://gratonsui.com">Privacy</a><a href="https://gratonsui.com">Terms</a></div>
+
+<div class="section"><h2>Why GRAT?</h2><p class="sub">We built GRAT differently. No tricks. No hidden mint. Just trust.</p>
+<div class="grid3">
+<div class="box"><h3>📈 Growth</h3><p>We focus on real growth - community, content and partnerships. Not fake hype.</p></div>
+<div class="box"><h3>🎁 Reward</h3><p>Holders are the project. We reward loyalty and long-term belief.</p></div>
+<div class="box"><h3>🤝 Trust</h3><p>Fixed supply, locked liquidity and transparent team. What you see is what you get.</p></div>
+</div></div>
+
+<div class="section"><h2>Tokenomics</h2><p class="sub">Simple and fair. 200,000 GRAT only.</p>
+<div class="grid3">
+<div class="box"><h3>60% - Community</h3><p>For holders, liquidity and growth.</p></div>
+<div class="box"><h3>25% - Rewards</h3><p>For rewards, giveaways and loyalty.</p></div>
+<div class="box"><h3>15% - Team & Marketing</h3><p>Locked and used transparently for growth.</p></div>
+</div></div>
+
+<div class="section"><h2>A Letter From The Team</h2><div class="letter">
+<p>Dear GRAT Family,</p>
+<p>We started GRAT with one simple idea: a token people can actually trust.</p>
+<p>No mint. No fake promises. Just a small supply, a strong community, and a team that shows up every day.</p>
+<p>We are not here for one pump. We are here to build something that lasts on SUI.</p>
+<p>Thank you for believing in us early. This is just the beginning.</p>
+<p><b>- Team GRAT</b><br><span style="color:#9ca3af">Growth. Reward. Trust.</span></p>
+</div></div>
+
+<div class="section"><h2>How To Buy</h2><p class="sub">Buy GRAT in 4 easy steps</p>
+<div class="steps">
+<div class="step"><b>1</b><h3 style="margin:10px 0">Get SUI Wallet</h3><p style="color:#9ca3af">Download Sui Wallet or Suiet Wallet.</p></div>
+<div class="step"><b>2</b><h3 style="margin:10px 0">Get SUI</h3><p style="color:#9ca3af">Buy SUI from an exchange and send to your wallet.</p></div>
+<div class="step"><b>3</b><h3 style="margin:10px 0">Go to Cetus</h3><p style="color:#9ca3af">Paste GRAT contract address on Cetus.</p></div>
+<div class="step"><b>4</b><h3 style="margin:10px 0">Swap</h3><p style="color:#9ca3af">Swap SUI for GRAT. Welcome to the family!</p></div>
+</div></div>
+
+<div class="section" style="text-align:center"><h2>Join The Community</h2><p class="sub">Be part of the growth.</p>
+<a href="#" class="btn">Join Telegram</a> &nbsp; <a href="#" class="btn-outline">Follow on X</a>
 </div>
-<div class="footer">GRAT = Growth, Reward And Trust | https://gratonsui.com<br>© 2026 GRAT on Sui</div>
+
+<footer><div class="logo" style="font-size:22px">GR<span>AT</span></div><p style="margin-top:10px">© 2026 GRAT. Growth. Reward. Trust.</p><p style="font-size:12px;margin-top:10px">Crypto is risky. Always do your own research. Never invest more than you can afford to lose.</p></footer>
+</div>
+<script>
+function copyCA(){let t=document.getElementById('ca').innerText;navigator.clipboard.writeText(t);alert('Contract Address Copied!')}
+</script>
 </body>
 </html>
