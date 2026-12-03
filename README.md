@@ -1,177 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GRAT on Sui - Whitepaper</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:#0b0b0f;color:#fff;line-height:1.7}
+  .hero{background:linear-gradient(135deg,#0a1f14,#111827,#3b2a00);text-align:center;padding:60px 20px 45px;border-bottom:5px solid #ffd700}
+  .hero h1{font-size:56px;letter-spacing:4px}
+  .hero h1 span{color:#ffd700}
+  .hero p{font-size:18px;color:#e5e5e5;max-width:720px;margin:14px auto}
+  .badge{display:inline-block;background:#ffd700;color:#000;padding:8px 22px;border-radius:30px;font-weight:800;font-size:14px}
+  .container{max-width:880px;margin:0 auto;padding:30px 20px 60px}
+  .card{border-radius:18px;padding:30px;margin-bottom:24px;border:1px solid rgba(255,255,255,0.15)}
+  .card h2{font-size:28px;margin-bottom:14px}
+  .card p{font-size:16px}
+  .box{background:rgba(0,0,0,0.45);border:1px dashed #fff;border-radius:12px;padding:16px;word-break:break-all;font-size:13px;margin:14px 0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  .mini{background:rgba(0,0,0,0.35);border-radius:12px;padding:18px;text-align:center}
+  .mini b{font-size:24px;display:block}
+  .mini span{font-size:13px;opacity:0.85}
+  .btn{display:inline-block;padding:14px 28px;border-radius:30px;font-weight:800;text-decoration:none;margin:8px 5px}
+  .center{text-align:center}
+  .footer{text-align:center;padding:30px;color:#999;font-size:13px}
+  @media(max-width:600px){.hero h1{font-size:36px}.grid{grid-template-columns:1fr}}
 
-*GRAT = Growth, Reward And Trust*
-*Community token on Sui | 200K Fixed Supply | No Mint*
-*Built by the community, for the community.*
+  /* 1. WHAT IS GRAT - GOLD */
+  .s1{background:linear-gradient(135deg,#2b1d00,#4a3300);border-color:#ffd700}
+  .s1 h2{color:#ffd700;border-left:6px solid #ffd700;padding-left:12px}
+  .s1 b{color:#ffe27a}
 
-*GRAT ON SUI - $GRT*
-*WHITEPAPER*
-*Version 1.9 | Sui Network | 2026*
+  /* 2. LETTER - GREEN */
+  .s2{background:linear-gradient(135deg,#052e16,#0a5c2e);border-color:#22c55e}
+  .s2 h2{color:#86efac;border-left:6px solid #22c55e;padding-left:12px}
+  .s2 b{color:#bbf7d0}
 
-*Official Website:* https://gratonsui.com
-*Network:* Sui Network
-*Contract Address:* 0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21::grt::GRT
-*Verified Contract:* https://suivision.xyz/package/0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21?tab=Code
+  /* 3. TOKEN INFO - BLUE */
+  .s3{background:linear-gradient(135deg,#0a1a3d,#1e3a8a);border-color:#60a5fa}
+  .s3 h2{color:#93c5fd;border-left:6px solid #60a5fa;padding-left:12px}
+  .s3 .mini b{color:#dbeafe}
+  .s3 .btn{background:#60a5fa;color:#000}
 
-*TABLE OF CONTENTS*
-1. What Is GRAT?
-2. Letter From The Team
-3. Abstract
-4. Vision & Mission
-5. Token Information
-6. Tokenomics & Distribution
-7. Liquidity Lock & Supply Security
-8. Roadmap
-9. How To Buy
-10. Official Links & Verification Status
-11. Exchange - From DEX To CEX
-12. Listing Information
-13. Disclaimer
+  /* 4. TOKENOMICS - PURPLE */
+  .s4{background:linear-gradient(135deg,#2e1065,#6d28d9);border-color:#c084fc}
+  .s4 h2{color:#e9d5ff;border-left:6px solid #c084fc;padding-left:12px}
+  .s4 b{color:#f5d0fe}
 
----
+  /* 5. LIQUIDITY - RED / ORANGE LOCK */
+  .s5{background:linear-gradient(135deg,#450a0a,#991b1b);border-color:#f87171}
+  .s5 h2{color:#fecaca;border-left:6px solid #f87171;padding-left:12px}
+  .s5 b{color:#fff}
 
-*1. WHAT IS GRAT?*
+  /* 6. ROADMAP - TEAL */
+  .s6{background:linear-gradient(135deg,#042f2e,#0f766e);border-color:#2dd4bf}
+  .s6 h2{color:#99f6e4;border-left:6px solid #2dd4bf;padding-left:12px}
+  .s6 li{list-style:none;background:rgba(0,0,0,0.3);padding:12px 16px;border-radius:10px;margin:10px 0;border-left:4px solid #2dd4bf}
 
-*GRAT = Growth, Reward And Trust*
+  /* 7. HOW TO BUY - ORANGE */
+  .s7{background:linear-gradient(135deg,#431407,#ea580c);border-color:#fb923c}
+  .s7 h2{color:#fed7aa;border-left:6px solid #fb923c;padding-left:12px}
 
-- *G - Growth:* GRAT grows together with the Community. We are not here to disappear, we are here to grow.
-- *R - Reward:* Everyone who holds, supports and shares GRAT will be rewarded. Community first.
-- *A - And*
-- *T - Trust:* Truth and trust are our foundation. Contract Verified, Liquidity Locked, Supply Fixed.
+  /* 8. LISTING - PINK / GOLD */
+  .s8{background:linear-gradient(135deg,#4a044e,#a21caf);border-color:#f0abfc}
+  .s8 h2{color:#f5d0fe;border-left:6px solid #f0abfc;padding-left:12px}
+  .s8 .btn{background:#ffd700;color:#000}
+  .s8 .btn-outline{background:transparent;color:#fff;border:2px solid #fff}
 
-*GRAT is not just a memecoin. GRAT is a promise.*
+  /* 9. DISCLAIMER - GREY */
+  .s9{background:#1f2937;border-color:#6b7280}
+  .s9 h2{color:#d1d5db}
+  .s9 p{color:#9ca3af;font-size:14px}
+</style>
+</head>
+<body>
 
----
+<div class="hero">
+  <div class="badge">COMMUNITY TOKEN ON SUI</div>
+  <h1>GRAT <span>ON SUI</span></h1>
+  <p><b>GRAT = Growth, Reward And Trust</b><br>Built by the community, for the community.</p>
+  <p>200K Fixed Supply | No Mint | Verified Contract</p>
+  <a class="btn" style="background:#ffd700;color:#000" href="https://app.cetus.zone" target="_blank">Buy on Cetus 🚀</a>
+  <a class="btn" style="background:transparent;color:#fff;border:2px solid #fff" href="https://gratonsui.com" target="_blank">gratonsui.com</a>
+</div>
 
-*2. LETTER FROM THE TEAM - WHY PEOPLE ARE NOT TRADING YET? WE UNDERSTAND.*
+<div class="container">
 
-Many people see GRAT and hesitate. Not because GRAT is not good, but because of one reason: They see "Proceed with caution" in wallet.
+  <div class="card s1">
+    <h2>1. What Is GRAT?</h2>
+    <p><b>G - Growth:</b> GRAT grows together with the Community. We are not here to disappear, we are here to grow.</p>
+    <p><b>R - Reward:</b> Everyone who holds, supports and shares GRAT will be rewarded. Community first.</p>
+    <p><b>T - Trust:</b> Truth and trust are our foundation. Contract Verified, Liquidity Locked, Supply Fixed.</p>
+    <p style="margin-top:12px"><b>GRAT is not just a memecoin. GRAT is a promise.</b></p>
+  </div>
 
-In crypto, people are afraid of scam tokens. We understand that fear. It is normal.
+  <div class="card s2">
+    <h2>2. Letter From The Team</h2>
+    <p>Many people see GRAT and hesitate because they see "Proceed with caution" in wallet. We understand that fear. It is normal.</p>
+    <p style="margin-top:10px">But here is the truth: GRAT is not here for a quick pump and dump. We are not here to run away. We are here for the Community.</p>
+    <p style="margin-top:10px"><b>Our Contract is now VERIFIED on SuiVision.</b> Our source code is public for everyone to see. No hidden mint, no hidden functions.</p>
+    <p style="margin-top:10px"><i>Verified is not our dream. Verified is our starting point.</i></p>
+  </div>
 
-But here is the truth: GRAT is not here for a quick pump and dump. We are not here to run away.
+  <div class="card s3">
+    <h2>3. Token Information</h2>
+    <div class="grid">
+      <div class="mini"><b>$GRT</b><span>Ticker</span></div>
+      <div class="mini"><b>200,000</b><span>Total Supply</span></div>
+      <div class="mini"><b>Sui Network</b><span>Network</span></div>
+      <div class="mini"><b>9 Decimals</b><span>Decimals</span></div>
+    </div>
+    <h3 style="margin-top:16px;color:#dbeafe">Contract Address</h3>
+    <div class="box">0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21::grt::GRT</div>
+    <a class="btn" href="https://suivision.xyz/package/0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21?tab=Code" target="_blank">View Verified Contract ✅</a>
+  </div>
 
-We are here for the Community.
+  <div class="card s4">
+    <h2>4. Tokenomics & Distribution</h2>
+    <p>Community - <b>75,000 $GRT (37.5%)</b> - Airdrops, rewards and growth.</p>
+    <p>Liquidity Pool - <b>67,000 $GRT (33.5%)</b> - For trading on Cetus. LOCKED 🔒</p>
+    <p>Marketers - <b>50,000 $GRT (25%)</b> - Marketing, partnerships and awareness.</p>
+    <p>Investors - <b>7,000 $GRT (3.5%)</b> - 1,750 x 4 Investors.</p>
+    <p>Funder - <b>1,000 $GRT (0.5%)</b> - For initial funding.</p>
+    <p style="margin-top:10px">✅ 75,000 + 67,000 + 50,000 + 7,000 + 1,000 = 200,000 $GRT (100%)</p>
+  </div>
 
-*Our Contract is now VERIFIED on SuiVision.* Our source code is public for everyone to see. No hidden mint, no hidden functions.
+  <div class="card s5">
+    <h2>5. Liquidity Lock & Supply Security</h2>
+    <p>🔒 <b>Liquidity Pool of 67,000 $GRT is LOCKED.</b> No one can remove the Liquidity, not even the Team. Community funds are safe. Status: LOCKED ✅</p>
+    <p style="margin-top:10px">Total Supply is fixed at 200,000 $GRT. No further minting will occur. No mint authority. Proven in Verified Source Code on SuiVision.</p>
+  </div>
 
-Our mission is simple: Build *Growth*, give *Reward*, earn *Trust*.
+  <div class="card s6">
+    <h2>6. Roadmap</h2>
+    <ul>
+      <li><b>Phase 1 - Launch:</b> Token Creation, Website, Telegram & X Community</li>
+      <li><b>Phase 2 - Community:</b> Distribution of 75,000 $GRT</li>
+      <li><b>Phase 3 - Trading:</b> Liquidity Pool 67,000 $GRT on Cetus - LOCKED 🔒</li>
+      <li><b>Phase 4 - Growth:</b> More holders, partnerships, Verification ✅</li>
+      <li><b>Phase 5 - Listing:</b> Official Market Listing - 30 November 2026</li>
+      <li><b>Phase 6 - Exchange:</b> CEX Listing - From DEX to Centralized Exchange 🚀</li>
+    </ul>
+  </div>
 
-_Verified is not our dream. Verified is our starting point._
+  <div class="card s7">
+    <h2>7. How To Buy</h2>
+    <p>1. Download Sui Wallet<br>2. Buy SUI<br>3. Go to Cetus - app.cetus.zone<br>4. Paste Contract Address<br>5. Swap SUI for $GRT</p>
+    <p style="margin-top:10px">⚠️ Always verify you are using the official Contract Address. Beware of fake tokens.</p>
+  </div>
 
----
+  <div class="card s8 center">
+    <h2>8. Listing Information</h2>
+    <p><b style="font-size:24px;color:#fff">30 November 2026</b></p>
+    <p>6:00 PM WAT (Nigeria) / 12:00 PM EST (New York) / 9:00 AM PST (California)</p>
+    <p>Platform: Cetus</p>
+    <br>
+    <a class="btn" href="https://t.me/GRATonSui_Official" target="_blank">Join Telegram</a>
+    <a class="btn btn-outline" href="https://x.com/GRATonSui" target="_blank">Follow on X</a>
+  </div>
 
-*3. ABSTRACT*
-GRAT on Sui ($GRT) is a community-driven token on the Sui Network. *GRAT means Growth, Reward And Trust.*
+  <div class="card s9">
+    <h2>9. Disclaimer</h2>
+    <p>Crypto is volatile. $GRT is a meme token for community and fun. Not financial advice. Do your own research. Only invest what you can afford to lose.</p>
+  </div>
 
-Created for fun, community, and fair distribution. No hidden allocation. Transparent and simple.
+</div>
 
-GRAT was built to give everyone a fair chance to participate in the growth of a community token on one of the fastest blockchains in the world.
+<div class="footer">
+  GRAT = Growth, Reward And Trust | https://gratonsui.com<br>
+  © 2026 GRAT on Sui. All rights reserved.
+</div>
 
-*Built by the community, for the community.*
-
----
-
-*4. VISION & MISSION*
-_Vision:_ To build one of the strongest meme communities on Sui, built on Growth, Reward And Trust.
-_Mission:_ Fair chance for everyone to own $GRT, trade easily on Cetus, and grow together with transparency and trust.
-
----
-
-*5. TOKEN INFORMATION*
-- _Token Name:_ GRAT on Sui
-- _Ticker:_ $GRT
-- _Meaning:_ Growth, Reward And Trust
-- _Network:_ Sui Network
-- _Standard:_ Sui Coin Standard
-- _Total Supply:_ 200,000 $GRT
-- _Decimals:_ 9
-- _Official Website:_ https://gratonsui.com
-- _Contract Address:_ 0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21::grt::GRT
-- _Verified On:_ SuiVision - View Verified Code Here: https://suivision.xyz/package/0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21?tab=Code
-
----
-
-*6. TOKENOMICS & DISTRIBUTION*
-Total Supply: 200,000 $GRT
-- _Community - 75,000 $GRT (37.5%)_ - For community distribution, airdrops, rewards and growth.
-- _Liquidity Pool - 67,000 $GRT (33.5%)_ - For trading on Cetus. LOCKED.
-- _Marketers - 50,000 $GRT (25%)_ - For marketing, partnerships and awareness.
-- _Investors - 7,000 $GRT (3.5%)_ - 1,750 $GRT x 4 Investors.
-- _Funder - 1,000 $GRT (0.5%)_ - For initial funding.
-_Verification:_ 75,000 + 67,000 + 50,000 + 7,000 + 1,000 = 200,000 $GRT (100%) ✅
-No team wallet holds hidden supply. All allocation is public.
-
----
-
-*7. LIQUIDITY LOCK & SUPPLY SECURITY*
-_Liquidity Lock 🔒_ The Liquidity Pool of 67,000 $GRT is LOCKED. No one can remove the Liquidity, not even the Team. Community funds are safe. Status: LOCKED ✅
-_Mint & Supply_ Total Supply is fixed at 200,000 $GRT. No further minting will occur. Supply is locked, no inflation. No mint authority. This is proven in our Verified Source Code on SuiVision.
-
----
-
-*8. ROADMAP*
-_Phase 1 - Launch:_ Token Creation, Website, Telegram & X Community
-_Phase 2 - Community:_ Community Distribution of 75,000 $GRT
-_Phase 3 - Trading:_ Liquidity Pool 67,000 $GRT on Cetus - LOCKED 🔒
-_Phase 4 - Growth:_ More holders, partnerships, listings, Verification - SuiVision Verified ✅
-_Phase 5 - Listing:_ Official Market Listing - 30 November 2026
-_Phase 6 - Exchange:_ CEX Listing - From DEX to Centralized Exchange 🚀
-
-_Verification Goal:_ SuiVision Verified ✅, Sui Wallet Verified, Cetus Verified, CoinGecko Listing, CoinMarketCap Listing.
-
----
-
-*9. HOW TO BUY*
-1. Download Sui Wallet
-2. Buy SUI
-3. Go to Cetus - https://app.cetus.zone
-4. Paste Contract Address
-5. Swap SUI for $GRT
-Always verify you are using the official Contract Address above. Beware of fake tokens. Check our Verified Contract on SuiVision before buying.
-
----
-
-*10. OFFICIAL LINKS & VERIFICATION STATUS*
-- _Website:_ https://gratonsui.com
-- _Linktree:_ https://linktr.ee/gratcoins
-- _Telegram:_ https://t.me/GRATonSui_Official
-- _X (Twitter):_ https://x.com/GRATonSui
-- _Buy on Cetus:_ https://app.cetus.zone
-- _Verified Contract (SuiVision):_ https://suivision.xyz/package/0x1eb5e3aba930dde9489929b045a9d4f3d63334246e6e6bcdfdf9fc6cc34b6e21?tab=Code
-_Verification Status:_ ✅ VERIFIED on SuiVision. Application in progress for Sui Registry, Cetus, CoinGecko and CoinMarketCap.
-
----
-
-*11. EXCHANGE - FROM DEX TO CEX 🚀*
-
-GRAT starts on Cetus (DEX). That is our first market.
-
-But GRAT will not stop there. After Verification, GRAT will move to Centralized Exchange (CEX).
-
-_Our Exchange Journey:_
-_Step 1:_ Cetus (DEX) - Already Live
-_Step 2:_ Verification - SuiVision Verified ✅, CoinGecko & CoinMarketCap in progress
-_Step 3:_ CEX Listing - MEXC, http://Gate.io, Bitget, KuCoin
-
-_Why Exchange?_
-- So people everywhere can buy GRAT with Naira, Dollar, USDT, without Sui Wallet stress
-- So GRAT becomes known around the world
-- So GRAT price becomes stronger
-
-We did not come to stay only on Cetus. We came to go to Exchange. We came for the Community. We came to stay in the world.
-
-_GRAT on Exchange is our next destination._
-
----
-
-*12. LISTING INFORMATION*
-_Official Listing Date:_ 30 November 2026
-_Listing Time:_ 6:00 PM WAT (Nigeria) / 12:00 PM EST (New York, USA) / 9:00 AM PST (California, USA)
-_Platform:_ Cetus - https://app.cetus.zone
-
----
-
-*13. DISCLAIMER*
-Crypto is volatile. $GRT is a meme token for community and fun. Not financial advice. Do your own research. Only invest what you can afford to lose.
-
-*GRAT = Growth, Reward And Trust | https://gratonsui.com*
+</body>
+</html>
